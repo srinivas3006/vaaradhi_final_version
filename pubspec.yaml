@@ -1,0 +1,76 @@
+name: vaaradhi
+description: VAARADHI news, video, local updates, ads, and citizen journalism mobile app.
+publish_to: 'none'
+version: 1.8.7+27
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  shared_preferences: ^2.5.5
+  share_plus: ^13.2.0
+  path_provider: ^2.1.6
+  package_info_plus: ^10.2.0
+  screenshot: ^3.0.0
+  cached_network_image: ^3.4.1
+  flutter_cache_manager: ^3.4.1
+  flutter_tts: ^4.0.2
+  youtube_player_flutter: ^10.0.1
+  webview_flutter: ^4.10.0
+  dio: ^5.10.0
+  url_launcher: ^6.3.2
+  geolocator: ^14.0.3
+  geocoding: ^5.0.0
+  video_player: ^2.12.0
+  firebase_core: ^4.11.0
+  firebase_messaging: ^16.4.1
+  pdf: ^3.12.0
+  timeago: ^3.7.1
+  image_picker: ^1.2.3
+  shimmer: ^3.0.0
+  crypto: ^3.0.7
+  uuid: ^4.5.3
+  flutter_secure_storage: ^10.3.1
+  visibility_detector: ^0.4.0+2
+  provider: ^6.1.5+1
+  gal: ^2.3.3
+  flutter_local_notifications: ^22.3.1
+  image_picker_android: ^0.8.13+23
+  image_picker_platform_interface: ^2.11.1
+  image: ^4.5.4
+  fluttertoast: ^10.0.0
+  firebase_auth: ^6.7.0
+  youtube_player_iframe: ^6.0.2
+  flutter_widget_from_html_core: ^0.17.4
+  html: ^0.15.6
+  in_app_update: ^5.0.0
+  in_app_review: ^2.0.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+  # Test-only: a fake video player for the ad playback tests.
+  plugin_platform_interface: ^2.1.8
+  video_player_platform_interface: ^6.9.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo.png"
+
+flutter:
+  uses-material-design: true
+  shaders:
+    - shaders/arc_flex.frag
+  assets:
+    - assets/images/
+    # Ramabhadra (headlines) and Mandali (story text), bundled so every
+    # phone renders the same fonts, offline too; google_fonts finds them
+    # by file name.
+    - assets/fonts/
