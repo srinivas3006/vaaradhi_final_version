@@ -58,4 +58,14 @@ imagesof phone/
 *.png.tmp
 android/.kotlin/
 
-/.codex/ads-four-face-local/tls-*.pem
+# Local credentials and generated test certificates
+.env
+.env.*
+!.env.example
+*.key
+*.p12
+*.pfx
+*-key.pem
+/.codex/ads-four-face-local/tls-cert.pem
+*firebase-adminsdk*.json
+service-account*.json
